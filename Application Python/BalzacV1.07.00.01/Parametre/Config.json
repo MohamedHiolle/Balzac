@@ -1,0 +1,12 @@
+{
+    "Hysteresis": "2.0",
+    "NumeroExploitant": "06 45 74 21 87",
+    "CodeExploitant": "2506",
+    "Menu": "Menu17.json",
+    "AlerteMaxi": "9.0",
+    "AlerteMini": "1.0",
+    "Actionneur": "Actionneur17.json",
+    "GroupFroid": "Froid",
+    "ID_Machine": "BALZAC4108",
+    "Periode": "1200"
+}

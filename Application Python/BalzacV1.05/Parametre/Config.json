@@ -1,0 +1,14 @@
+{
+    "EtalonnageAmbian": "0.0",
+    "Menu": "Menu17.json",
+    "GroupFroid": "NoFroid",
+    "Periode": "3600",
+    "AlerteMaxi": "9.0",
+    "ID_Machine": "BALZAC0000",
+    "Actionneur": "Actionneur17.json",
+    "CodeExploitant": "1234",
+    "EtalonnageEvaporateur": "0.0",
+    "Hysteresis": "2.0",
+    "AlerteMini": "1.0",
+    "NumeroExploitant": "06 01 02 03 04"
+}

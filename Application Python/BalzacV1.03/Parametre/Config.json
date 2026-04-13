@@ -1,0 +1,11 @@
+{
+	"Menu" : "Menu34.json",
+	"Actionneur" : "Actionneur34.json",
+	"CodeExploitant" : "0000",
+	"NumeroExploitant" : "06 01 02 03 04",
+	"EtalonnageAmbian" : 0.0,
+	"EtalonnageEvaporateur" : 0.0,
+	"Hysteresis" : 2.0,
+	"AlerteMini" : 0.0,
+	"AlerteMaxi" : 9.0
+}

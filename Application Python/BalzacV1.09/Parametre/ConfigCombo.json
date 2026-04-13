@@ -1,0 +1,56 @@
+{
+    "Actionneur": "Actionneur34.json",
+    "Menu": "Menu34.json",
+    "GroupFroid": "NoFroid",
+    "NumeroExploitant": "06 01 02 03 04",
+    "CodeExploitant": "1111",
+    "ID_Machine": "BALZAC5199",
+    "AlerteMaxi": "6",
+    "Periode": "1200",
+    "Hysteresis": "1",
+    "AlerteMini": "4",
+
+    "ModeCombo": true,
+    "NbMachines": 5,
+
+    "Machine1": {
+        "Modele": "34",
+        "Actionneur": "Actionneur34.json",
+        "Menu": "Menu34.json",
+        "OffsetX": 30,
+        "OffsetY": 30,
+        "NumeroCasierDebut": 1
+    },
+    "Machine2": {
+        "Modele": "17",
+        "Actionneur": "Actionneur17.json",
+        "Menu": "Menu17.json",
+        "OffsetX": 300,
+        "OffsetY": 30,
+        "NumeroCasierDebut": 35
+    },
+    "Machine3": {
+        "Modele": "15",
+        "Actionneur": "Actionneur15.json",
+        "Menu": "Menu15.json",
+        "OffsetX": 570,
+        "OffsetY": 30,
+        "NumeroCasierDebut": 52
+    },
+    "Machine4": {
+        "Modele": "34",
+        "Actionneur": "Actionneur34S.json",
+        "Menu": "Menu34.json",
+        "OffsetX": 150,
+        "OffsetY": 580,
+        "NumeroCasierDebut": 67
+    },
+    "Machine5": {
+        "Modele": "17",
+        "Actionneur": "Actionneur17.json",
+        "Menu": "Menu17.json",
+        "OffsetX": 420,
+        "OffsetY": 580,
+        "NumeroCasierDebut": 101
+    }
+}

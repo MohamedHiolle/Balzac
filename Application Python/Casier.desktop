@@ -1,0 +1,4 @@
+[Desktop Entry]
+Type=Application
+Name=Casier
+Exec=python3 /home/pi/BalzacV1/BalzacMultiConfig.py

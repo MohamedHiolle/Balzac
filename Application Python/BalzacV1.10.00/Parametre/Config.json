@@ -1,0 +1,12 @@
+{
+    "NumeroExploitant": "06 01 02 03 04",
+    "AlerteMini": "0.0",
+    "Periode": "1200",
+    "ID_Machine": "BALZAC0001",
+    "AlerteMaxi": "20.0",
+    "Menu": "Menu34.json",
+    "Hysteresis": "1",
+    "GroupFroid": "NoFroid",
+    "CodeExploitant": "1111",
+    "Actionneur": "Actionneur34.json"
+}
